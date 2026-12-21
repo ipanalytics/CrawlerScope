@@ -9,7 +9,7 @@ _English version: [README.md](README.md)_
 <p align="center">
   <a href="https://github.com/ipanalytics/CrawlerScope/actions/workflows/crawler-scope.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/ipanalytics/CrawlerScope/crawler-scope.yml?branch=main&label=collector"></a>
   <a href="https://ipanalytics.github.io/CrawlerScope/"><img alt="GitHub Pages" src="https://img.shields.io/badge/pages-online-brightgreen"></a>
-  <a href="./LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-blue"></a>
+  <a href="https://github.com/the-shop/mitnc/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License: MITNC-1.0"></a>
   <img alt="Dataset" src="https://img.shields.io/badge/dataset-43%20services-2f6fdd">
   <img alt="Prefixes" src="https://img.shields.io/badge/CIDR-7%2C180%20prefixes-success">
   <img alt="Version" src="https://img.shields.io/badge/schema-v1-informational">
@@ -310,7 +310,8 @@ Workflow:
 
 ## Лицензия
 
-CrawlerScope распространяется под лицензией [MIT License](./LICENSE).
+MITNC-1.0 (MIT + No Claude) — полный текст в [`LICENSE`](./LICENSE). Сторонние данные и источники сохраняют свои условия.
+
 
 ## Отказ от ответственности
 
